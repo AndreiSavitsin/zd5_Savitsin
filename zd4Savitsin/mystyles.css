@@ -1,0 +1,40 @@
+﻿^contentpage {
+    background-color: green;
+}
+stacklayout {
+    margin: 20px;
+
+}
+^stacklayout {
+    color: red;
+}
+label {
+    color: red;
+}
+#header {
+    color: red;
+}
+.english {
+    font-weight: bold;
+    font-size: large;
+    color: darkblue;
+}
+.russian {
+    font-size: medium;
+}
+stacklayout label {
+    font-family: Verdana;
+}
+stacklayout > label {
+    font-family: Verdana;
+}
+label, button {
+    background-color: green;
+}
+label + button {
+    background-color: green;
+}
+
+label ~ button {
+    background-color: green;
+}

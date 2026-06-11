@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "VDta8A/OgMCo8OkcbDILKy3oK1zSLrAp9C8/UrwYfQ8x7RGLoS9RV5Q8+mZsMQB6IwjRSgJopLZiTaE7y1qWaA==",
+  "success": true,
+  "projectFilePath": "C:\\AndroidStudio_projects\\Savitsin\\zd4_Savitsin\\zd4Savitsin.iOS\\zd4Savitsin.iOS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\305-8\\.nuget\\packages\\system.numerics.vectors\\4.5.0\\system.numerics.vectors.4.5.0.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\xamarin.essentials\\1.6.1\\xamarin.essentials.1.6.1.nupkg.sha512",
+    "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\xamarin.forms\\5.0.0.2012\\xamarin.forms.5.0.0.2012.nupkg.sha512"
+  ],
+  "logs": []
+}

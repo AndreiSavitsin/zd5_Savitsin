@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4Savitsin.Page3">
+    <ContentPage.Resources>
+        <StyleSheet>
+            <![CDATA[
+            ^contentpage {
+                background-color: lightcyan
+            }
+ 
+            stacklayout {
+                margin: 15;
+                padding: 10;
+            }
+            ]]>
+        </StyleSheet>
+    </ContentPage.Resources>
+
+    <StackLayout>
+        <Label x:Name="header" StyleId="header" Text="Subject"></Label>
+        <Label Text="Mathematics" StyleClass="english"/>
+        <Label Text="Математика" StyleClass="russian"/>
+        <Label Text="Literature" StyleClass="english"/>
+        <Label Text="Литература" StyleClass="russian"/>
+        <Label Text="English Language" StyleClass="english"/>
+        <Label Text="Английский язык" StyleClass="russian"/>
+    </StackLayout>
+</ContentPage>
