@@ -1,0 +1,149 @@
+﻿/* Общие стили */
+* {
+    background-color: #1a1a2e;
+    color: #ffffff;
+}
+
+/* Стили для Welcome страницы */
+.welcome-page {
+    background-color: #16213e;
+}
+
+.welcome-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #e94560;
+    margin: 20px;
+    text-align: center;
+}
+
+.welcome-label {
+    font-size: 18px;
+    color: #ffffff;
+    margin: 5px;
+}
+
+.welcome-entry {
+    background-color: #0f3460;
+    color: #ffffff;
+    border-color: #e94560;
+    border-width: 1px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+.welcome-button {
+    background-color: #e94560;
+    color: #ffffff;
+    border-radius: 25px;
+    padding: 15px;
+    margin: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.welcome-button-disabled {
+    background-color: #666666;
+    color: #999999;
+    border-radius: 25px;
+    padding: 15px;
+    margin: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.welcome-checkbox {
+    color: #e94560;
+    margin: 5px;
+}
+
+.welcome-forgot {
+    color: #e94560;
+    font-size: 14px;
+    text-decoration: underline;
+    margin: 5px;
+}
+
+/* Стили для второго экрана (Profile) */
+.profile-page {
+    background-color: #1a1a2e;
+}
+
+.profile-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #e94560;
+    margin: 20px;
+    text-align: center;
+}
+
+.profile-label {
+    font-size: 20px;
+    color: #ffffff;
+    margin: 15px;
+    text-align: center;
+}
+
+.profile-info {
+    font-size: 22px;
+    color: #e94560;
+    margin: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Стили для третьего экрана (Selection) */
+.selection-page {
+    background-color: #16213e;
+}
+
+.selection-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #e94560;
+    margin: 20px;
+    text-align: center;
+}
+
+.selection-picker {
+    background-color: #0f3460;
+    color: #ffffff;
+    border-color: #e94560;
+    border-width: 1px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.selection-slider {
+    margin: 20px;
+}
+
+.selection-slider-label {
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+    margin: 5px;
+}
+
+.selection-result {
+    background-color: #0f3460;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+}
+
+.selection-result-text {
+    font-size: 16px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.selection-result-highlight {
+    font-size: 18px;
+    color: #e94560;
+    text-align: center;
+    font-weight: bold;
+}
